@@ -1,0 +1,224 @@
+body{
+    margin: 0;
+    background-color: aliceblue;
+}
+img{
+    max-width: 100%;
+}
+nav ul div li{
+    list-style: none;
+    display: inline-block;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+}
+.flex-nav1{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin-left: 50px;
+    gap: 30px;
+}
+.flex-nav2{
+    padding: 25px 55px;
+    color: white;
+    background-color: black;
+    font-size: 0.8rem;
+}
+.logo{
+    display: inline-block;
+    vertical-align: middle;
+    max-width: 110px;
+    margin-right: 20px;
+}
+.news-body{
+    display: block;
+    margin: 120px auto;
+    width: 70%;
+}
+.main-title1::after{
+    margin: 30px 0 40px;
+    content: "";
+    display: block;
+    background-color: black;
+    height: 1px;
+    width:35px;
+}
+.maintitle-h1{
+    letter-spacing: 1.5px;
+    font-size: 2.5rem;
+    font-family: serif;
+    margin-bottom: 0;
+}
+.maintitle-p1{
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    margin-top: 0;
+}
+.news-flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 140px;
+}
+.news-flex2 > time {
+    display: inline-block;
+}
+.news-flex2 > p {
+    display: inline-block;
+    margin: 0;
+    color: white;
+    background-color: black;
+    font-size: 0.8rem;
+    padding: 1px 2.5px;
+}
+.news-flex2{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+/*適用されてない*/
+.section-main::after{
+    content: "";
+    padding-left: 20px;
+    border-left: 1px solid black;
+}
+.flex-article1{
+    display: flex;
+    position: relative;
+    flex-wrap: wrap;
+}
+.about-img{
+    display: inline-block;
+    width: 55%;
+    margin-bottom: 100px;
+}
+.main-title2{
+    display: inline-block;
+    width: 36%;
+    margin: 0 45px;
+    position: absolute;
+    bottom: 40px;
+    right: 0;
+}
+.articletitle-p1::after{
+    margin: 30px 0 40px;
+    content: "";
+    display: block;
+    background-color: black;
+    height: 1px;
+    width:35px;
+}
+.articletitle-h1{
+    letter-spacing: 1px;
+    font-size: 2.5rem;
+    font-weight: 350;
+    margin-bottom: 0;
+}
+.articletitle-p1{
+    letter-spacing: 1.5px;
+    font-size: 1.1rem;
+    font-family: serif;
+    margin-top: 0;
+    margin-bottom: 25px;
+    white-space: pre-line;
+}
+.article2{
+    display: block;
+    margin: 120px auto;
+}
+.main-title3{
+    margin-left: 15%;
+}
+.articletitle2-h1{
+    letter-spacing: 2px;
+    font-size: 2.5rem;
+    font-weight: 350;
+    margin-bottom: 0;
+}
+.articletitle2-p1::after{
+    margin: 30px 0 40px;
+    content: "";
+    display: block;
+    background-color: black;
+    height: 1px;
+    width:35px;
+}
+.articletitle2-p1{
+    letter-spacing: 1.5px;
+    font-size: 1.1rem;
+    font-family: serif;
+    margin-top: 0;
+    margin-bottom: 25px;
+    white-space: pre-line;
+}
+.businessbox-article2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    width: 65%;
+    margin: 0 auto;
+}
+.go-bottom{
+    margin-top: 100px;
+}
+.business{
+    width: 100%;
+    display: inline-block;
+    margin: 0 auto 45px;
+}
+.business > p{
+    margin-bottom: 7px;
+}
+.business > p::before{
+    content: "";
+    width: 7px;
+    height: 1px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 7px;
+    background-color: black;
+}
+.articletitle3-h1{
+    letter-spacing: 1px;
+    font-size: 2.5rem;
+    font-weight: 350;
+    margin: 0
+}
+.articletitle3-p1{
+    letter-spacing: 1.5px;
+    font-size: 1.1rem;
+    font-family: serif;
+    margin-top: 0;
+    margin-bottom: 25px;
+    white-space: pre-line;
+}
+.articletitle3-p1::after{
+    margin: 30px 0 40px;
+    content: "";
+    display: block;
+    background-color: black;
+    height: 1px;
+    width:35px;
+}
+.article3{
+    background-color: white;
+    width: 40%;
+    margin-left: 8%;
+    padding: 7% 4%;
+    position: relative;
+    z-index: -10;
+}
+.article3::after{
+    position: absolute;
+    top: 15%;
+    left: 65%;
+    content: "";
+    z-index: 10;
+    background-image: url(../img.corporate/company.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 46vw;
+    height: 55vh;
+}
